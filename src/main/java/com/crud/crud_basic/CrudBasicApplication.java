@@ -8,9 +8,13 @@ import org.springframework.context.ConfigurableApplicationContext;
 public class CrudBasicApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(CrudBasicApplication.class, args);
-        System.out.println("This program is Running Successfully");
-        System.out.println("Additional text added for testing purpose");
+        ConfigurableApplicationContext context = SpringApplication.run(CrudBasicApplication.class, args);
+        try {
+            InterClass interClass = context.getBean(InterClass.class);
+            System.out.println("Result is : "+interClass.passMethod(3, 0));
+        } catch (Exception ex) {
+            System.out.println("Exception Occured: " + ex.getMessage());
+        }
     }
 
 }
