@@ -1,4 +1,4 @@
-package com.crud.crud_basic.classAndObjects;
+package com.crud.crud_basic.oops.classAndObjects;
 
 public class SampleClass {
 
